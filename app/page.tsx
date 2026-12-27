@@ -534,6 +534,64 @@ if (whatsappTab) {
       </section>
 
       <footer className="footer">
+        
+<section
+  id="visit-us"
+  style={{
+    padding: "70px 6%",
+    background: "#f5f2eb",
+    color: "#222",
+    textAlign: "center",
+  }}
+>
+  <p style={{ letterSpacing: "3px" }}>
+    FIND YOUR WAY TO US
+  </p>
+
+  <h2 style={{ fontSize: "36px", margin: "15px 0" }}>
+    Visit <em>Dolphin Aquarium</em>
+  </h2>
+
+  <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
+    No 5 Monasakthi Valagam, Cheyur - Vandavasi Rd,
+    Sothupakkam, Tamil Nadu 603319
+  </p>
+
+  <p style={{ marginBottom: "20px" }}>
+    Contact:{" "}
+    <a href="tel:7845637566">
+      7845637566
+    </a>
+  </p>
+
+  <iframe
+    title="Dolphin Aquarium shop location"
+    src="https://maps.google.com/maps?q=No%205%20Monasakthi%20Valagam%2C%20Cheyur%20-%20Vandavasi%20Rd%2C%20Sothupakkam%2C%20Tamil%20Nadu%20603319&output=embed"
+    width="100%"
+    height="400"
+    style={{ border: 0, borderRadius: "12px" }}
+    loading="lazy"
+    allowFullScreen
+  />
+
+  <a
+    href="https://www.google.com/maps/search/?api=1&query=No%205%20Monasakthi%20Valagam%2C%20Cheyur%20-%20Vandavasi%20Rd%2C%20Sothupakkam%2C%20Tamil%20Nadu%20603319"
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{
+      display: "inline-block",
+      marginTop: "25px",
+      padding: "14px 25px",
+      background: "#b58b43",
+      color: "#fff",
+      textDecoration: "none",
+      borderRadius: "5px",
+    }}
+  >
+    Get Directions ↗
+  </a>
+</section>
+
         <a className="brand footer-brand" href="#">
           <span className="brand-mark">D</span>
           <span>
