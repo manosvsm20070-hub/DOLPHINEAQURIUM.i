@@ -1070,3 +1070,42 @@ input:focus-visible {
     grid-column: auto;
   }
 }
+/* VISIT DOLPHIN AQUARIUM - SOFT MINT BACKGROUND */
+
+#visit-us {
+  background: #e6f4ff !important;
+  color: #172b40 !important;
+}
+
+#visit-us h2 {
+  color: #172b40;
+}
+
+#visit-us > a:last-child {
+  background: #087987 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+
+/* MAKE HERO FISH IMAGE MORE VIBRANT */
+
+.hero-image {
+  opacity: 0.9;
+}
+
+.hero-shade {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(247, 249, 255, 0.97) 0%,
+      rgba(247, 249, 255, 0.82) 30%,
+      rgba(247, 249, 255, 0.35) 52%,
+      rgba(247, 249, 255, 0.08) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(229, 245, 245, 0.12),
+      transparent 50%
+    );
+}
