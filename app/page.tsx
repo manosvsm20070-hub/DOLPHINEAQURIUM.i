@@ -323,68 +323,6 @@ if (whatsappTab) {
         </div>
       </header>
 
-      <section className="hero" id="home">
-        <div className="hero-image" />
-        <div className="hero-shade" />
-
-        <div className="hero-content">
-          <p className="eyebrow">
-            <span /> THE ART OF AQUATIC LIVING
-          </p>
-
-          <h1>
-            Bring the<br />
-            <em>ocean</em> home.
-          </h1>
-
-          <p className="hero-copy">
-            Discover vibrant fish, considered essentials and everything
-            you need to create your own underwater world.
-          </p>
-
-          <div className="hero-actions">
-            <a className="button button-gold" href="#products">
-              Explore the collection <span>↗</span>
-            </a>
-            <a className="text-link" href="#fish">
-              Discover live fish
-            </a>
-          </div>
-
-          <div className="hero-note">
-            <span>✦</span> Thoughtfully selected for aquarium enthusiasts
-          </div>
-        </div>
-
-        <div className="hero-index">01 <span>/</span> 03</div>
-      </section>
-
-      <section className="intro-strip" id="about">
-        <div>
-          <span className="strip-number">01</span>
-          <p>
-            <strong>Curated selection</strong>
-            <small>Fish & aquarium essentials</small>
-          </p>
-        </div>
-
-        <div>
-          <span className="strip-number">02</span>
-          <p>
-            <strong>Care that matters</strong>
-            <small>Products chosen with care</small>
-          </p>
-        </div>
-
-        <div>
-          <span className="strip-number">03</span>
-          <p>
-            <strong>Here to help</strong>
-            <small>Guidance for your aquarium</small>
-          </p>
-        </div>
-      </section>
-
       <section className="collection section-wrap" id="products">
         <div className="section-heading">
           <div>

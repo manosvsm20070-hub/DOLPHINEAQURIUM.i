@@ -996,9 +996,18 @@ input:focus-visible {
     margin-top: 14px;
   }
 
-  .filter-row {
-    margin-top: 30px;
-  }
+ .filter-row {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.filters {
+  justify-content: flex-end;
+  width: 100%;
+  overflow-x: auto;
+}
 
   .filters {
     gap: 17px;
