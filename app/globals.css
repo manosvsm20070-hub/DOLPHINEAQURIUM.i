@@ -1109,3 +1109,31 @@ input:focus-visible {
       transparent 50%
     );
 }
+/* KEEP MAIN HEADER VISIBLE WHILE SCROLLING */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+}
+
+/* KEEP PRODUCT CATEGORY BAR VISIBLE */
+.filter-row {
+  position: sticky;
+  top: 82px;
+  z-index: 90;
+  background: #f7f9ff;
+  padding-top: 14px;
+}
+
+/* MOBILE HEADER HEIGHT */
+@media (max-width: 620px) {
+  .filter-row {
+    top: 70px;
+  }
+}
+
+/* KEEP ADDRESS SECTION VISIBLE BELOW STICKY HEADER */
+#visit-us {
+  scroll-margin-top: 100px;
+}

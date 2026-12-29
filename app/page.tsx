@@ -309,8 +309,7 @@ if (whatsappTab) {
           <a href="#home">Home</a>
           <a href="#fish">Live Fish</a>
           <a href="#products">Shop</a>
-          <a href="#about">About</a>
-        </nav>
+<a href="#visit-us">About</a>        </nav>
 
         <div className="header-actions">
           <a className="owner-link" href="/owner">Owner Portal</a>
