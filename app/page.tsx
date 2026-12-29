@@ -486,6 +486,19 @@ if (whatsappTab) {
                 <p className="product-description">
                   {product.description || "Discover this product at Dolphin Aquarium."}
                 </p>
+                <div className={`stock-status ${
+  product.stock <= 0
+    ? "out-of-stock"
+    : product.stock <= 3
+    ? "low-stock"
+    : "in-stock"
+}`}>
+  {product.stock <= 0
+    ? "Out of Stock"
+    : product.stock <= 3
+    ? `Only ${product.stock} left`
+    : `Available: ${product.stock}`}
+</div>
 
                 <div className="product-bottom">
                   <strong>
